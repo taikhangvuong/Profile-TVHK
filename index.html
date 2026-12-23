@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trình Vũ Hải Khang · Tác giả ứng dụng</title>
+<meta name="description" content="Trang giới thiệu Trình Vũ Hải Khang, tác giả các dòng ứng dụng Boss.*, Hero.*, King.*, HC.* và các ứng dụng desktop C++ cho Windows.">
+<meta name="author" content="Trình Vũ Hải Khang">
+<meta property="og:title" content="Trình Vũ Hải Khang · Tác giả ứng dụng">
+<meta property="og:description" content="Ứng dụng Android, ứng dụng trên Cloudflare, hệ thống PHP và ứng dụng desktop C++ cho Windows.">
+<meta property="og:type" content="profile">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EHK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="Về đầu trang">
+      <span class="brand-mark">HK</span>
+      <span class="brand-name">Trình Vũ Hải Khang</span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#ung-dung">Ứng dụng</a>
+      <a href="#he-thong">Hệ thống</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Đổi giao diện sáng hoặc tối" title="Đổi giao diện sáng / tối">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="avatar" aria-hidden="true">HK</div>
+      <div>
+        <p class="eyebrow">Tác giả ứng dụng · Nhà phát triển phần mềm</p>
+        <h1>Trình Vũ Hải Khang</h1>
+        <p class="lead">Tôi xây dựng ứng dụng Android, ứng dụng chạy trên Cloudflare, hệ thống PHP trên hosting và ứng dụng desktop C++ cho Windows. Các sản phẩm được tổ chức thành từng dòng riêng, mỗi dòng phục vụ một nhóm nhu cầu.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#ung-dung">Xem các dòng ứng dụng</a>
+          <a class="btn" href="#lien-he">Liên hệ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gioi-thieu" class="section">
+    <div class="wrap">
+      <h2>Giới thiệu</h2>
+      <div class="grid stats">
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label">dòng ứng dụng: Boss.*, Hero.*, King.*, HC.*</span></div>
+        <div class="stat"><span class="stat-num">Android</span><span class="stat-label">ứng dụng công cụ, ghi chú, tài chính, cộng đồng</span></div>
+        <div class="stat"><span class="stat-num">Cloudflare</span><span class="stat-label">bộ ứng dụng HC.* trên Workers, D1, KV, R2</span></div>
+        <div class="stat"><span class="stat-num">C++</span><span class="stat-label">ứng dụng desktop cho Windows 11</span></div>
+      </div>
+      <p class="muted">Mỗi dòng sản phẩm có phạm vi rõ ràng: Boss.* cho tài chính và kinh doanh, Hero.* cho công cụ kỹ thuật, kỹ năng số và phát triển cá nhân, King.* cho kết nối nhóm và cộng đồng, HC.* cho các ứng dụng chạy trên Cloudflare.</p>
+    </div>
+  </section>
+
+  <section id="ung-dung" class="section alt">
+    <div class="wrap">
+      <h2>Các dòng ứng dụng</h2>
+
+      <article class="card line">
+        <div class="line-head">
+          <span class="tag tag-boss">Boss.*</span>
+          <h3>Tài chính và kinh doanh</h3>
+        </div>
+        <p>Ứng dụng Android nhiều người dùng trên cùng một thiết bị, đăng ký bằng giấy phép (license). Hệ thống: <a href="https://titoboss.com" target="_blank" rel="noopener">titoboss.com</a>.</p>
+        <ul class="apps">
+          <li><strong>Boss.tch</strong><span>Quản lý tài chính cá nhân, nhiều người dùng, dữ liệu tài chính giữ trên máy.</span></li>
+          <li><strong>Boss.note</strong><span>Sổ ghi chú cá nhân dạng Text và Markdown, có quản lý liên kết và 10 tông màu.</span></li>
+        </ul>
+      </article>
+
+      <article class="card line">
+        <div class="line-head">
+          <span class="tag tag-hero">Hero.*</span>
+          <h3>Công cụ kỹ thuật và phát triển cá nhân</h3>
+        </div>
+        <p>Bộ ứng dụng Android gọn nhẹ cho công việc kỹ thuật, kỹ năng số và nhu cầu hằng ngày. Hệ thống: <a href="https://titohero.com" target="_blank" rel="noopener">titohero.com</a>.</p>
+        <div class="chips-group">
+          <h4>Tài liệu và tệp</h4>
+          <div class="chips">
+            <span>Hero.md</span><span>Hero.txt</span><span>Hero.json</span><span>Hero.csv</span><span>Hero.xml</span><span>Hero.pdf</span><span>Hero.epub</span><span>Hero.files</span><span>Hero.zip</span><span>Hero.log</span>
+          </div>
+        </div>
+        <div class="chips-group">
+          <h4>Lập trình và mạng</h4>
+          <div class="chips">
+            <span>Hero.code</span><span>Hero.snip</span><span>Hero.diff</span><span>Hero.regex</span><span>Hero.hex</span><span>Hero.hash</span><span>Hero.jwt</span><span>Hero.sql</span><span>Hero.api</span><span>Hero.ssh</span><span>Hero.net</span>
+          </div>
+        </div>
+        <div class="chips-group">
+          <h4>Cá nhân và đa phương tiện</h4>
+          <div class="chips">
+            <span>Hero.todo</span><span>Hero.journal</span><span>Hero.habit</span><span>Hero.timer</span><span>Hero.vault</span><span>Hero.img</span><span>Hero.audio</span><span>Hero.deck</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card line">
+        <div class="line-head">
+          <span class="tag tag-king">King.*</span>
+          <h3>Kết nối nhóm và cộng đồng</h3>
+        </div>
+        <p>Họ 28 ứng dụng Android dành cho nhóm, cùng xây từ một ứng dụng lõi King.play (Kotlin, Jetpack Compose, Firebase). Cộng đồng: <a href="https://titoking.com" target="_blank" rel="noopener">titoking.com</a>.</p>
+        <div class="chips">
+          <span>King.play</span><span>King.group</span><span>King.court</span><span>King.chess</span><span>King.gym</span><span>King.golf</span>
+        </div>
+      </article>
+
+      <article class="card line">
+        <div class="line-head">
+          <span class="tag tag-hc">HC.*</span>
+          <h3>HeroApp for Cloudflare</h3>
+        </div>
+        <p>Bộ ứng dụng chạy trên nền Cloudflare, được xây lần lượt theo thứ tự đánh số, bắt đầu từ HC.auth, HC.admin và HC.config. Tên miền: <a href="https://titoadmin.com" target="_blank" rel="noopener">titoadmin.com</a>.</p>
+      </article>
+
+      <article class="card line">
+        <div class="line-head">
+          <span class="tag tag-desk">Desktop</span>
+          <h3>Ứng dụng C++ cho Windows 11</h3>
+        </div>
+        <ul class="apps">
+          <li><strong>HeroDeck</strong><span>Widget màn hình desktop (C++ Win32, SQLite), kèm phiên bản web và Android.</span></li>
+          <li><strong>VPS Desk</strong><span>Quản lý nhiều máy chủ VPS cùng lúc.</span></li>
+          <li><strong>Quản lý hệ thống API</strong><span>Chọn nguồn API, xem danh sách dữ liệu, lưu vào SQLite.</span></li>
+          <li><strong>Bảng điều khiển Cloudflare</strong><span>Xem và quản lý Workers, D1, KV, R2 qua Cloudflare API.</span></li>
+          <li><strong>Bảng điều khiển Google Cloud</strong><span>Quản lý tài nguyên Google Cloud từ desktop.</span></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="he-thong" class="section">
+    <div class="wrap">
+      <h2>Hệ thống</h2>
+      <div class="grid sites">
+        <a class="card site" href="https://titohero.com" target="_blank" rel="noopener">
+          <span class="site-name">titohero.com</span>
+          <span class="site-desc">Hệ thống chính, dòng ứng dụng Hero.*</span>
+        </a>
+        <a class="card site" href="https://titoboss.com" target="_blank" rel="noopener">
+          <span class="site-name">titoboss.com</span>
+          <span class="site-desc">Dòng ứng dụng Boss.*: Boss.tch, Boss.note</span>
+        </a>
+        <a class="card site" href="https://titoking.com" target="_blank" rel="noopener">
+          <span class="site-name">titoking.com</span>
+          <span class="site-desc">Cộng đồng của dòng King.*</span>
+        </a>
+        <a class="card site" href="https://titoadmin.com" target="_blank" rel="noopener">
+          <span class="site-name">titoadmin.com</span>
+          <span class="site-desc">Hệ thống PHP trên hosting và ứng dụng HC.*</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="lien-he" class="section alt">
+    <div class="wrap">
+      <h2>Liên hệ</h2>
+      <div class="grid contacts">
+        <a class="card contact" href="mailto:qtking.tvhk@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">qtking.tvhk@gmail.com</span>
+        </a>
+        <a class="card contact" href="https://zalo.me/0399788359" target="_blank" rel="noopener">
+          <span class="contact-label">Zalo</span>
+          <span class="contact-value">0399788359</span>
+        </a>
+        <a class="card contact" href="https://titohero.com" target="_blank" rel="noopener">
+          <span class="contact-label">Hệ thống</span>
+          <span class="contact-value">titohero.com</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="copyright">
+      <h2 class="copyright-title">Thông tin bản quyền</h2>
+      <dl>
+        <div><dt>Tác giả</dt><dd>Trình Vũ Hải Khang</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:qtking.tvhk@gmail.com">qtking.tvhk@gmail.com</a></dd></div>
+        <div><dt>Zalo</dt><dd><a href="https://zalo.me/0399788359" target="_blank" rel="noopener">0399788359</a></dd></div>
+        <div><dt>Hệ thống</dt><dd><a href="https://titohero.com" target="_blank" rel="noopener">https://titohero.com</a></dd></div>
+      </dl>
+    </div>
+    <p class="muted small">© <span id="year">2026</span> Trình Vũ Hải Khang. Bảo lưu mọi quyền.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById("themeToggle");
+    function current() {
+      var t = root.getAttribute("data-theme");
+      if (t) return t;
+      return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    btn.addEventListener("click", function () {
+      var next = current() === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+    var y = document.getElementById("year");
+    if (y) y.textContent = new Date().getFullYear();
+  })();
+</script>
+</body>
+</html>
